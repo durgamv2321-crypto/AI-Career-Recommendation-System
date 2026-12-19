@@ -1,0 +1,51 @@
+skill_id,skill_name,category
+S001,Python,Programming
+S002,Java,Programming
+S003,C++,Programming
+S004,JavaScript,Programming
+S005,SQL,Database
+S006,R,Programming
+S007,HTML,Web
+S008,CSS,Web
+S009,React,Web
+S010,Node.js,Backend
+S011,Machine Learning,AI/ML
+S012,Deep Learning,AI/ML
+S013,Natural Language Processing,AI/ML
+S014,Computer Vision,AI/ML
+S015,Generative AI,AI/ML
+S016,Statistics,Data
+S017,Probability,Data
+S018,Linear Algebra,Mathematics
+S019,Calculus,Mathematics
+S020,Data Structures,Computer Science
+S021,Algorithms,Computer Science
+S022,TensorFlow,Framework
+S023,PyTorch,Framework
+S024,Scikit-learn,Framework
+S025,Pandas,Data
+S026,NumPy,Data
+S027,Matplotlib,Data
+S028,Power BI,Analytics
+S029,Tableau,Analytics
+S030,Excel,Analytics
+S031,Git,Tools
+S032,GitHub,Tools
+S033,Docker,DevOps
+S034,Kubernetes,DevOps
+S035,AWS,Cloud
+S036,Microsoft Azure,Cloud
+S037,Google Cloud,Cloud
+S038,Apache Spark,Big Data
+S039,Hadoop,Big Data
+S040,ETL,Data Engineering
+S041,Data Warehousing,Data Engineering
+S042,REST API,Backend
+S043,FastAPI,Backend
+S044,Flask,Backend
+S045,MongoDB,Database
+S046,PostgreSQL,Database
+S047,MySQL,Database
+S048,Time Series Analysis,Data
+S049,Data Visualization,Analytics
+S050,MLOps,AI/ML

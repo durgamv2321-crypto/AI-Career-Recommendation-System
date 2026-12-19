@@ -1,0 +1,11 @@
+job_id,job_role,description
+J001,AI/ML Engineer,Designs and deploys machine learning and AI systems.
+J002,Data Scientist,"Uses statistics, data analysis and machine learning to solve business problems."
+J003,Data Analyst,Analyzes data and creates reports and dashboards for decision making.
+J004,Data Engineer,"Builds data pipelines, storage systems and data infrastructure."
+J005,Software Developer,"Designs, develops and maintains software applications."
+J006,Web Developer,Builds and maintains front-end and back-end web applications.
+J007,NLP Engineer,Develops systems that process and understand human language.
+J008,Computer Vision Engineer,Develops AI systems for images and video.
+J009,Cloud/DevOps Engineer,"Builds, deploys and manages reliable cloud applications and infrastructure."
+J010,Business Intelligence Analyst,Transforms organizational data into dashboards and business insights.
